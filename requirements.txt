@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+
+The dataset is :
+link [IMDB Dataset of 50K Movie (Translated Urdu Reviews) — Kaggle](https://www.kaggle.com/datasets/akkefa/imdb-dataset-of-50k-movie-translated-urdu-reviews)
